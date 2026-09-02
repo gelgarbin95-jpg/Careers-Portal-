@@ -24,6 +24,8 @@
     --brick-tint:#F5E4DF;
     --slate:#7C8B93;
     --slate-tint:#E9EDEE;
+    --teal:#3E7C8C;
+    --teal-tint:#E3EDEF;
     --focus:#2B4C43;
     --radius:6px;
   }
@@ -363,11 +365,12 @@
   const TEMPLATES_KEY = "email_templates";
   const SETTINGS_KEY = "portal_settings";
 
-  const STATUSES = ["Applied","Shortlisted","Interview Scheduled","On Hold","Missed Interview","Hired","Rejected"];
+  const STATUSES = ["Applied","Shortlisted","Interview Scheduled","Interviewed","On Hold","Missed Interview","Hired","Rejected"];
   const STATUS_COLOR = {
     "Applied": "var(--slate)",
     "Shortlisted": "var(--amber)",
     "Interview Scheduled": "var(--pine)",
+    "Interviewed": "var(--teal)",
     "On Hold": "var(--plum)",
     "Missed Interview": "var(--brick)",
     "Hired": "var(--pine)",
